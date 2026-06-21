@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+
+*.pyc
+*.pyo
+
+.env
+
+.vscode/
+
+data/raw/*.csv
+data/raw/*.txt
+data/raw/*.zip
+
+.DS_Store
