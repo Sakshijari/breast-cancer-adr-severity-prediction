@@ -8,8 +8,8 @@ __pycache__/
 
 .vscode/
 
-data/raw/*.csv
-data/raw/*.txt
-data/raw/*.zip
+data/processed/
+data/raw/
+*.csv
 
 .DS_Store
